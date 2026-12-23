@@ -11,12 +11,8 @@ This repository contains Python practice programs and examples created while lea
 - **Conditional Statements**
   - `if` statement
   - `if-else` statement
-  - `if-elif-else` statement
-- **Flow Control**
-  - Conditional execution
-  - `for` loop examples
-  - Separating values based on conditions
-  - Pass and fail student lists
+  - `if-elif-else` statement 
+
 
 ## Project Files
 

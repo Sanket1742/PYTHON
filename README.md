@@ -11,8 +11,8 @@ This repository contains Python practice programs and examples created while lea
 - **Conditional Statements**
   - `if` statement
   - `if-else` statement
-  - `if-elif-else` statement 
-
+  - `if-elif-else` statement
+  **Dictionary
 
 ## Project Files
 

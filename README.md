@@ -12,7 +12,7 @@ This repository contains Python practice programs and examples created while lea
   - `if` statement
   - `if-else` statement
   - `if-elif-else` statement
-  **Dictionary
+  **Dictionary   
     
 ## Project Files
 

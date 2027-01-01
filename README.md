@@ -10,7 +10,7 @@ This repository contains Python practice programs and examples created while lea
   - String slicing
 - **Conditional Statements**
   - `if` statement
-  - `if-else` statement
+  - `if-else` statement  
   - `if-elif-else` statement
   **Dictionary   
            
